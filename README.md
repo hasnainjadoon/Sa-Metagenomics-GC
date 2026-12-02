@@ -8,7 +8,7 @@ Investigating the role of *S. anginosus* as a gastric cancer-associated pathogen
 
 | Step | Script | Tool |
 |------|--------|------|
-| 1. Download raw data | `01_download_sra.sh` | SRA Toolkit |
+| 1. Download raw data | `01_download_sra.sh` | CNGB data tools |
 | 2. Quality control | `02_kneaddata_qc.sh` | KneadData + Trimmomatic |
 | 3. Taxonomic profiling | `03_metaphlan.sh` | MetaPhlAn 4 |
 | 4. Functional profiling | `04_humann.sh` | HUMAnN 3 |
