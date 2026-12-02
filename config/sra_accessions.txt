@@ -1,5 +1,22 @@
-# SRA accession list for gastric cancer metagenome datasets
-# Add accessions here, one per line
-# Example:
-# SRR1234567
-# SRR1234568
+# Accession list for gastric cancer metagenome datasets
+# Dataset: Qin et al. 2026, Cell Reports Medicine
+# "Distinct signatures in the human gut and oral microbiomes of gastric cancer"
+# DOI: 10.1016/j.xcrm.2026.102761
+#
+# Data repository: CNGB/CNSA (China National GeneBank Sequence Archive)
+# Project accession: CNP0004342
+# URL: https://db.cngb.org/data_resources/project/CNP0004342/
+#      (also: https://db.genomics.cn/data_resources/project/CNP0004342/)
+#
+# 404 total samples: 312 stool + 92 saliva
+# Groups: GC (gastric cancer) vs ChG (chronic gastritis)
+# Cohorts: Cohort 1 (stool), Cohort 2 (stool + saliva)
+# 87 matched saliva-stool metagenomes for strain-level analysis
+# Sequencing: Shotgun WMS on DNBSEQ platform (BGI)
+#
+# NOTE: Individual sample accessions (CNS*/CNX*) must be obtained from
+# the CNGB project page above. CNGB accessions are NOT compatible with
+# NCBI SRA Toolkit (fasterq-dump). Use CNGBdb data download tools or
+# contact BGI for data access.
+#
+# Add individual sample accessions below, one per line:

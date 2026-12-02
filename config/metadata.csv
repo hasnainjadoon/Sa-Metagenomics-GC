@@ -1,5 +1,9 @@
-sample_id,group,age,sex
-# Replace with your actual sample metadata
-# group should be "GC" or "healthy"
-# SRR12345678,GC,58,M
-# SRR12345679,healthy,55,F
+sample_id,group,sample_type,cohort,age,sex
+# Dataset: Qin et al. 2026, Cell Reports Medicine (CNP0004342)
+# Groups: GC = gastric cancer, ChG = chronic gastritis
+# Sample types: stool, saliva
+# Cohorts: cohort1 (stool only), cohort2 (stool + saliva)
+# 404 total: 312 stool + 92 saliva; 87 matched saliva-stool pairs
+#
+# Populate from CNGB project page or supplementary tables:
+# https://db.cngb.org/data_resources/project/CNP0004342/
