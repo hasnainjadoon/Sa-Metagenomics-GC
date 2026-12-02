@@ -1,0 +1,5 @@
+# SRA accession list for gastric cancer metagenome datasets
+# Add accessions here, one per line
+# Example:
+# SRR1234567
+# SRR1234568

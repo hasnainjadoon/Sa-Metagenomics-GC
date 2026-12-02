@@ -1,0 +1,5 @@
+sample_id,group,age,sex
+# Replace with your actual sample metadata
+# group should be "GC" or "healthy"
+# SRR12345678,GC,58,M
+# SRR12345679,healthy,55,F
